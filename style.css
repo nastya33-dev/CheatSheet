@@ -24,6 +24,13 @@ caption {
     justify-content: center;
     text-align:center;
 }
+ol {
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+    margin-bottom: 30px;
+}
 ol li {
     list-style-position: inside;
 }
