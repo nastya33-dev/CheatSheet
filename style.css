@@ -5,7 +5,15 @@ body {
     padding: 20px;
     color: #333;
 }
-
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
 .header {
     justify-content: center;
     text-align:center;
